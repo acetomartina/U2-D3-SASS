@@ -1,0 +1,7 @@
+$buttons-map:  ( first-button: $blue,
+second-button: $orange,
+third-button: $green,
+);
+
+@each $name, $value in $buttons-map {.#{$name}
+{background-color: $value;}}

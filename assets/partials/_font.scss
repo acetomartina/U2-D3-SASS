@@ -1,0 +1,8 @@
+body {font-family: Arial, Helvetica, sans-serif;}
+
+@mixin bold {font-weight: bold;}
+@mixin big-size {font-size: 5em;
+    color:#28064F;}
+
+h1,h2 {@include bold;}
+h1 {@include big-size;}

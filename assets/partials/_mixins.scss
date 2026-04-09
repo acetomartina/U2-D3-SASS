@@ -1,0 +1,20 @@
+@mixin centered-space {display: flex;
+justify-content: space-between;
+align-items: center;}
+
+
+
+nav {@include centered-space}
+.hero {@include centered-space}
+main {@include centered-space;}
+
+@mixin misure-header {height: 35em;
+margin-bottom:10em;}
+
+header {@include misure-header}
+
+@mixin cards {border-radius: 50px;
+width: 400px;
+height: 400px;}
+
+body img {@include cards;}

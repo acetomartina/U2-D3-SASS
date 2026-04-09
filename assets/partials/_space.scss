@@ -1,0 +1,13 @@
+$padding: 3em;
+$margin-1: 1em;
+$altezza-nav: 4em;
+$max-w: 100%;
+
+nav {height: $altezza-nav;
+width: $max-w;}
+
+nav h2, a {padding: $padding;
+    margin:$margin-2;
+}
+
+
